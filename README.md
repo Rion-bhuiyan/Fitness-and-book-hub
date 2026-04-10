@@ -79,6 +79,7 @@ This project was created to improve:
 - Better UI enhancements  
 
 ---
+🌐 Live Demo: [https://your-username.github.io/repo-name/](https://rion-bhuiyan.github.io/Fitness-and-book-hub/)
 
 ## 👨‍💻 Author
 
