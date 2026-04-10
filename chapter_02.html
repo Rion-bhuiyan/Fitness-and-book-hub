@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-2</title>
+    <link rel="stylesheet" href="./chapter_02.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+        }
+        
+        .chapter-header h1:hover,
+        .chapter-header h2:hover {
+            color: red;
+        }
+
+        .navbtn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 30px auto;
+            width: 90%;
+        }
+
+        .btn1, .btn2 {
+            padding: 8px 26px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .btn1 {
+            background-color: red;
+        }
+
+        .btn2 {
+            background-color: green;
+        }
+
+        .btn1 a, .btn2 a {
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+
+        .btn1:hover {
+            background-color: #423d3d;
+            transform: translateY(-2px);
+        }
+
+        .btn2:hover {
+            background-color: rgb(163, 37, 37);
+            transform: translateY(-2px);
+        }
+
+        @media screen and (max-width: 768px) {
+            .chapter-header { padding: 20px 10px; }
+            .chapter-header h1 { font-size: 24px; }
+            .chapter-header h2 { font-size: 16px; }
+            .navbtn { gap: 10px; }
+            .btn1, .btn2 { padding: 10px 25px; font-size: 15px; }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header { padding: 15px 10px; }
+            .chapter-header h1 { font-size: 16px; }
+            .chapter-header h2 { font-size: 14px; }
+            .navbtn { flex-direction: column; gap: 10px; }
+            .btn1, .btn2 { width: 70%; margin: 8px 0; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 02</h1>
+        <h2>HTML Elements</h2>
+    </div>
+
+    <div class="layout">
+        <aside class="sidebar" style="margin-top: 0; font-size: 14px;">
+            <h3>Contents</h3>
+            <!-- Inline css -->
+            <ul style="padding: 0; list-style: none;"> 
+                <li><a href="#headings">2.1 Headings & Paragraphs</a></li>
+                <li><a href="#hyperlinks">2.3 Hyperlinks</a></li>
+                <li><a href="#images">2.4 Images & Charts</a></li>
+                <li><a href="#lists">2.5 Lists</a></li>
+                <li><a href="#tables">2.6 Advanced Tables</a></li>
+                <li><a href="#breaks">2.7 Breaks</a></li>
+                <li><a href="#progressBars">2.8 Progress Bars</a></li>
+                <li><a href="#computerCode">2.9 Computer Code</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+
+            <!-- 2.1 Headings & Paragraphs -->
+            <section id="headings" class="card">
+                <h2>2.1 Headings & 2.2 Paragraphs (Structuring Reports)</h2>
+                <p>The quarter concluded with a <strong>2.3% growth in managed assets</strong>, surpassing analyst expectations. Growth driven primarily by strong performance in the technology sector and strategic low-volatility bond purchases.</p>
+                <div class="example-box">
+                    <pre>
+                    &lt;!DOCTYPE html&gt;
+                    &lt;html&gt;
+                    &lt;head&gt;
+                    &lt;title&gt;My Website&lt;/title&gt;
+                    &lt;/head&gt;
+                    &lt;body&gt;
+                    &lt;h1&gt;Heading 1&lt;/h1&gt;
+                    &lt;h2&gt;Heading 2&lt;/h2&gt;
+                    &lt;h3&gt;Heading 3&lt;/h3&gt;
+                    &lt;h4&gt;Heading 4&lt;/h4&gt;
+                    &lt;h5&gt;Heading 5&lt;/h5&gt;
+                    &lt;h6&gt;Heading 6&lt;/h6&gt;
+                    &lt;/body&gt;
+                    &lt;/html&gt;
+                    </pre>
+                   </div>
+                                
+                <h2>We use &lt;p&gt; elements to create paragraphs since “p” stands for “paragraph.”</h2>
+                <div class="example-box">
+                <pre>
+                &lt;!DOCTYPE html&gt;
+                &lt;html&gt;
+                &lt;head&gt;
+                &lt;title&gt;My Website&lt;/title&gt;
+                &lt;/head&gt;
+                &lt;body&gt;
+                &lt;h1&gt;Heading 1&lt;/h1&gt;
+                &lt;p&gt;This is your first paragraph.&lt;/p&gt;
+                &lt;/body&gt;
+                &lt;/html&gt;
+                </pre>
+                </div>
+            </section>
+
+            <!-- 2.3 Hyperlinks -->
+            <section id="hyperlinks" class="card">
+                <h2>2.3 Hyperlinks (Data Navigation)</h2>
+                <div class="example-box">
+                <pre>
+                &lt;a href="https://sec.gov.bd/" target="_blank"&gt;Bangladesh Securities and Exchange Commission (BSEC)&lt;/a&gt;
+                </pre>
+                                </div>
+                                <div class="example-box">
+                <pre>
+                &lt;a href="#progressBars"&gt;Progress Bar Visualizations&lt;/a&gt;
+                </pre>
+                                </div>
+                                <div class="example-box">
+                <pre>
+                &lt;a href="files/Audit_Report_2025.pdf" download="Q4_2025_Audit_Report.pdf"&gt;Financial Report (PDF)&lt;/a&gt;
+                </pre>
+                </div>
+            </section>
+
+            <!-- 2.4 Images & Charts -->
+            <section id="images" class="card">
+                <h2>2.4 Images & Charts (Visualizing Data)</h2>
+                <p>Click on a financial segment in the dashboard below to navigate to the detailed report.</p>
+                <div class="example-box">
+            <pre>
+            &lt;img src="/images/Assets-and-Liabilities_.png" usemap="#dashboardmap" /&gt;
+            
+            &lt;map name="dashboardmap"&gt;
+              &lt;area shape="rect" coords="0,0,300,600" href="https://www.investopedia.com/ask/answers/032415/what-difference-between-current-assets-and-fixed-assets.asp" alt="Assets Report"&gt;
+              &lt;area shape="rect" coords="301,0,600,600" href="https://www.investopedia.com/articles/investing/100313/reviewing-liabilities-balance-sheet.asp" alt="Liabilities Report"&gt;
+            &lt;/map&gt;
+            </pre>
+                            </div>
+            </section>
+
+            <!-- 2.5 Lists -->
+            <section id="lists" class="card">
+                <h2>2.5 Lists (Data Organization)</h2>
+
+                <h3>Unordered List (Key Risk Factors)</h3>
+                <ul>
+                    <li>Cybersecurity Threat Level (High)</li>
+                    <li>Interest Rate Volatility</li>
+                    <li>Regulatory Changes in APAC Region</li>
+                    <li>Unexpected Geopolitical Events</li>
+                </ul>
+
+                <h3>Ordered List (KYC Verification Steps)</h3>
+                <ol>
+                    <li>Identity Document Submission (Passport/ID Card)</li>
+                    <li>Address Proof Verification (Utility Bill/Bank Statement)</li>
+                    <li>Background Check & Sanctions Screening</li>
+                    <li>Final Compliance Officer Approval</li>
+                </ol>
+
+                <h3>Description Lists (Financial Glossary)</h3>
+                <dl>
+                    <dt>Liquidity</dt>
+                    <dd>The ease with which an asset can be converted into cash without affecting its market price.</dd>
+                    <dt>Leverage</dt>
+                    <dd>The use of borrowed capital to finance an investment.</dd>
+                    <dt>Fiduciary</dt>
+                    <dd>A person or organization that acts on behalf of another to manage assets.</dd>
+                </dl>
+            </section>
+
+            <!-- 2.6 Advanced Tables -->
+            <section id="tables" class="card">
+                <h2>2.6 Advanced Tables (Complex Data Grids)</h2>
+                <p>This table demonstrates complex HTML table structure, including row and column grouping for clear segmentation of financial data.</p>
+                <div class="example-box">
+                <pre>
+                &lt;table class="banking-table"&gt;
+                  &lt;caption&gt;Summary of Asset Performance by Region and Category (Millions USD)&lt;/caption&gt;
+                  &lt;thead&gt;
+                    &lt;tr&gt;
+                      &lt;th rowspan="2"&gt;Region&lt;/th&gt;
+                      &lt;th colspan="2"&gt;Equities (Stocks)&lt;/th&gt;
+                      &lt;th colspan="2"&gt;Fixed Income (Bonds)&lt;/th&gt;
+                    &lt;/tr&gt;
+                    &lt;tr&gt;
+                      &lt;th&gt;Current Value&lt;/th&gt;
+                      &lt;th&gt;YTD Change (%)&lt;/th&gt;
+                      &lt;th&gt;Current Value&lt;/th&gt;
+                      &lt;th&gt;YTD Change (%)&lt;/th&gt;
+                    &lt;/tr&gt;
+                  &lt;/thead&gt;
+                &lt;/table&gt;
+                </pre>
+                </div>
+            </section>
+
+            <!-- 2.7 Breaks -->
+            <section id="breaks" class="card">
+                <h2>2.7 Breaks (Formatting for Clarity)</h2>
+                <h3>Line Breaking (&lt;br&gt;)</h3>
+                <p>
+                    Official Registered Address:<br>
+                    SecureBank Global Headquarters<br>
+                    100 Compliance Tower, Floor 42<br>
+                    Financial District, London, UK
+                </p>
+                <h3>Thematic Breaking (&lt;hr&gt;)</h3>
+                <hr>
+                <p style="font-style: italic">--- Technical System Integrity Check Follows ---</p>
+            </section>
+
+            <!-- 2.8 Progress Bars -->
+            <section id="progressBars" class="card">
+                <h2>2.8 Progress Bars (Visualizing Status)</h2>
+                <h3>Transaction Verification (&lt;progress&gt;)</h3>
+                <label for="txn-progress">AML Screening Process Completion:</label>
+                <progress id="txn-progress" value="75" max="100">75%</progress>
+                <p>75% of mandatory regulatory checks passed.</p>
+
+                <h3>Liquidity Ratio Meter (&lt;meter&gt;)</h3>
+                <label for="liquidity-ratio">Current Bank Liquidity Ratio (Target: 0.18):</label>
+                <meter id="liquidity-ratio" value="0.22" min="0" max="0.3" low="0.1" high="0.25" optimum="0.18">22%</meter>
+                <p>Current ratio is 0.22 (well within the safe zone).</p>
+            </section>
+
+            <!-- 2.9 Computer Code -->
+            <section id="computerCode" class="card">
+                <h2>2.9 Computer Code (&lt;code&gt;, &lt;pre&gt;)</h2>
+                <h3>Inline Code (&lt;code&gt;)</h3>
+                <p>The system requires the  API key for authentication. Transaction ID is automatically generated.</p>
+                <h3>Pre-formatted Text (&lt;pre&gt;)</h3>
+                <div class="example-box">
+              <pre>
+              +------------------------------------------------------+
+              | SECURITY WARNING: Authorized Access Only             |
+              |                                                      |
+              | All system interactions are logged and audited.      |
+              | Unauthorized use is strictly prohibited.             |
+              |                                                      |
+              | Session Timeout: 15:00 Mins                          |
+              +------------------------------------------------------+
+              </pre>
+                </div>
+            </section>
+
+            <!-- Navigation Buttons -->
+            <div class="navbtn">
+                <button class="btn1"><a href="chapter_01.html">Previous</a></button>
+                <button class="btn2"><a href="chapter_03.html">Next</a></button>
+            </div>
+
+        </main>
+    </div>
+</body>
+</html>
+

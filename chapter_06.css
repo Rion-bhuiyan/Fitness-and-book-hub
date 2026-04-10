@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+.top {
+    background: #004d99;
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 4px solid #003366;
+}
+
+.contentAndTopic {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.contents {
+    background: whitesmoke;
+    border: 2px solid #d0d7de;
+    border-radius: 6px;
+    padding: 20px;
+    height: auto;
+}
+
+.contents li {
+    margin: 6px 0;
+}
+.contents a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+.contents a:hover {
+    color: #004d99;
+}
+.topic {
+    background: #fff;
+    border: 1px solid #d0d7de;
+    
+}
+.media-container {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #f9fbfd;
+}
+.media-header {
+    margin-bottom: 10px;
+}
+.media-header h1 {
+    font-size: 24px;
+    
+}
+.media-header h2 {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+.media-description {
+    margin: 10px 0 15px 0;
+    color: #444;
+}
+audio {
+    width: 100%;
+    margin-bottom: 15px;
+}
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    border: 3px solid #ccc;
+}
+.transcript-box {
+    border: 1px solid #d0d7de;
+    border-radius: 5px;
+    padding: 16px;
+    background: #fff;
+}
+.transcript-box h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #004d99;
+}
+.transcript-box ul {
+    padding-left: 18px;
+}
+.transcript-box li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+.transcript-box p {
+    font-size: 14px;
+}
+@media (max-width: 768px) {
+
+    .contentAndTopic {
+        grid-template-columns: 1fr;
+    }
+    .contents {
+        order: 1;
+    }
+
+    .topic {
+        order: 2;
+    }
+    .top h1 {
+        font-size: 24px;
+    }
+    .top h2 {
+        font-size: 16px;
+    }
+    .media-header h1 {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .top {
+        padding: 20px 15px;
+    }
+    .top h1 {
+        font-size: 20px;
+    }
+    .top h2 {
+        font-size: 14px;
+    }
+    .contentAndTopic {
+        padding: 0 15px;
+    }
+    .topic {
+        padding: 15px;
+    }
+    .contents {
+        padding: 15px;
+    }
+    .media-container {
+        padding: 15px;
+    }
+    /* .media-header h1 {
+        font-size: 28px;
+    }
+    .media-header h2 {
+        font-size: 26px;
+    } */
+      .media-header h1 {
+        font-size: 18px;
+    }
+    .media-header h2 {
+        font-size: 14px;
+    }
+    .media-description {
+        font-size: 14px;
+    }
+
+}

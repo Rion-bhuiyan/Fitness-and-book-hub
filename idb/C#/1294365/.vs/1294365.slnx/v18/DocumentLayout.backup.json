@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Idb\\C#\\class_24\\1294365\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\ditest\\testclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\ditest\\testclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\ConsoleApp1.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\repositories\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\repositories\\genericrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\factories\\irepofactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\factories\\irepofactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\factories\\repofactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\factories\\repofactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\repositories\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\repositories\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|c:\\idb\\c#\\class_24\\1294365\\consoleapp1\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412B2187-3BFB-4233-B0DC-61A749CA020E}|ConsoleApp1\\1294365.csproj|solutionrelative:consoleapp1\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 382,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RepoFactory.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Factories\\RepoFactory.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Factories\\RepoFactory.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Factories\\RepoFactory.cs",
+              "RelativeToolTip": "ConsoleApp1\\Factories\\RepoFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T19:59:16.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestClass.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\DITest\\TestClass.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\DITest\\TestClass.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\DITest\\TestClass.cs*",
+              "RelativeToolTip": "ConsoleApp1\\DITest\\TestClass.cs*",
+              "ViewState": "AgIAADMAAAAAAAAAAAAswEIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:19:50.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepo.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Repositories\\GenericRepo.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Repositories\\GenericRepo.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Repositories\\GenericRepo.cs",
+              "RelativeToolTip": "ConsoleApp1\\Repositories\\GenericRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T17:04:31.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Repositories\\IRepo.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Repositories\\IRepo.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Repositories\\IRepo.cs",
+              "RelativeToolTip": "ConsoleApp1\\Repositories\\IRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:10:22.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepoFactory.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Factories\\IRepoFactory.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Factories\\IRepoFactory.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Factories\\IRepoFactory.cs",
+              "RelativeToolTip": "ConsoleApp1\\Factories\\IRepoFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:09:03.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Model\\Product.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Model\\Product.cs",
+              "RelativeToolTip": "ConsoleApp1\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T14:03:26.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Model\\Category.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Model\\Category.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Model\\Category.cs",
+              "RelativeToolTip": "ConsoleApp1\\Model\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:55:47.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Model\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Model\\BaseEntity.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Model\\BaseEntity.cs",
+              "RelativeToolTip": "ConsoleApp1\\Model\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:49:38.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Idb\\C#\\class_24\\1294365\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:43:35.937Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

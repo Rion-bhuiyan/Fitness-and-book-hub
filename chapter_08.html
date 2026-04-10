@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-8</title>
+    <link rel="stylesheet" href="./chapter_08.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 08</h1>
+        <h2>HTML Advanced</h2>
+    </div>
+    <div class="topclass">
+<!-- Inline css -->
+    <div class="middleclass" style=" border-radius: 8px;">
+
+        <h2>Table of Contents</h2>
+
+        <ol>
+            <li><a href="#intro">8.1 Introduction to CSS Layout</a></li>
+            <li><a href="#display">8.2 Display Property</a></li>
+            <li><a href="#position">8.3 Position Property</a></li>
+            <li><a href="#flexbox">8.4 Flexbox Layout</a></li>
+            <li><a href="#grid">8.5 Grid Layout</a></li>
+            <li><a href="#responsive">8.6 Responsive Design</a></li>
+        </ol>
+
+    </div>
+
+
+    <div class="middleclass">
+<!-- Inline css -->
+        <h1 style="color: #004d99;">Chapter 8: CSS Layout</h1>
+
+
+        <div id="intro" class="childclass">
+
+            <h3>8.1 Introduction to CSS Layout</h3>
+
+            <button class="toggle-btn">Show/Hide</button>
+
+            <p>
+                CSS layout is used to control the position and structure of elements on a webpage.
+                It allows developers to create modern, responsive, and organized designs.
+            </p>
+
+        </div>
+
+
+        <div id="display" class="childclass">
+
+            <h3>8.2 Display Property</h3>
+
+            <button class="toggle-btn">Show/Hide</button>
+
+            <p>
+                The display property defines how an element is displayed.
+                Common values include block, inline, inline-block, and none.
+            </p>
+
+            <div class="box-container">
+                <div class="box">Block</div>
+                <div class="box">Inline</div>
+                <div class="box">Inline-Block</div>
+            </div>
+
+        </div>
+
+
+        <div id="position" class="childclass">
+
+            <h3>8.3 Position Property</h3>
+
+            <button class="toggle-btn">Show/Hide</button>
+
+            <p>
+                The position property controls element positioning such as static,
+                relative, absolute, fixed, and sticky.
+            </p>
+
+            <div class="position-box">
+                Positioned Element
+            </div>
+
+        </div>
+
+
+        <div id="flexbox" class="childclass">
+
+            <h3>8.4 Flexbox Layout</h3>
+
+            <button class="toggle-btn">Show/Hide</button>
+
+            <p>
+                Flexbox is a one-dimensional layout system used to align items in rows or columns.
+            </p>
+
+            <div class="flex-container">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+
+        </div>
+
+
+        <div id="grid" class="childclass">
+
+            <h3>8.5 Grid Layout</h3>
+
+            <button class="toggle-btn">Show/Hide</button>
+
+            <p>
+                Grid layout is a two-dimensional layout system used for complex designs.
+            </p>
+
+            <div class="grid-container">
+                <div class="grid-item">A</div>
+                <div class="grid-item">B</div>
+                <div class="grid-item">C</div>
+                <div class="grid-item">D</div>
+            </div>
+
+        </div>
+
+
+        <div id="responsive" class="childclass">
+
+            <h3>8.6 Responsive Design</h3>
+
+            <button class="toggle-btn">Show/Hide</button>
+
+            <p>
+                Responsive design ensures that websites work properly on all screen sizes
+                including mobile, tablet, and desktop.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+    <div class="navbtn">
+    <button class="btn1"><a href="chapter_07.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_09.html">Next</a></button>
+</div>
+</body>
+</html>

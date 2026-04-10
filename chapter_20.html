@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-20</title>
+    <link rel="stylesheet" href="./chapter_20.css">
+    <style>
+        .chapter-header {
+             background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 20</h1>
+        <h2>CSS Transitions and Animations</h2>
+    </div>
+    <div class="contentAndTopic">
+    <div class="Animationsmiddle">
+        <h2>Table of Contents</h2>
+        <ol>
+            <li><a href="#cssTransitions">CSS Transitions</a>
+                <ol>
+                    <li><a href="#basicTrans">Basic Transitions</a></li>
+                    <li><a href="#transDelay">Transition Delay</a></li>
+                    <li><a href="#transTiming">Transition Timing</a></li>
+                    <li><a href="#transShorthand">Transition Shorthand</a></li>
+                </ol>
+            </li>
+            <li><a href="#cssAnimations">CSS Animations</a>
+                <ol>
+                    <li><a href="#twoStep">Two Step Animation</a></li>
+                    <li><a href="#multiStep">Loader Animation</a></li>
+                    <li><a href="#animDir">Animation Direction</a></li>
+                </ol>
+            </li>
+        </ol>
+    </div>
+    <div class="Animationschildlast">
+        <div id="cssTransitions">
+            <h1>20.1 CSS Transitions</h1>
+            <hr>
+            <!-- Inline css -->
+            <p style="color: blue; font-size: 16px;"">CSS transitions allow you to change CSS property values
+            smoothly (from one value to another) over a given duration.</p>
+            <p>Transitions create smooth visual effects when hovering elements.</p>
+            <div id="basicTrans">
+                <h3>Basic Transition</h3>
+                <div class="transitionBox basicBox">Hover Me</div>
+            </div>
+            <div id="transDelay">
+                <h3>Transition Delay</h3>
+                <div class="transitionBox delayBox">Hover With Delay</div>
+            </div>
+            <div id="transTiming">
+                <h3>Timing Function</h3>
+                <div class="timingArea">
+                    <div class="timingItem linearItem">Linear</div>
+                    <div class="timingItem easeItem">Ease</div>
+                </div>
+            </div>
+            <div id="transShorthand">
+                <h3>Shorthand Example</h3>
+                <div class="transitionBox shorthandBox">Smooth Effect</div>
+            </div>
+        </div>
+        <hr>
+        <div id="cssAnimations">
+            <h1>20.2 CSS Animations</h1>
+            <hr>
+            <!-- Inline css -->
+            <p style="color: blueviolet;">Animations let HTML elements gradually change from one style
+            to another. To use CSS animation, you must first define some
+            “ key-frames ” for the animation.</p>
+            <div id="twoStep">
+                <h3>Pulsing Alert</h3>
+                <div class="alertBox">System Alert</div>
+            </div>
+            <div id="multiStep">
+                <h3>Loading Animation</h3>
+                <div class="loaderBox"></div>
+            </div>
+            <div id="animDir">
+                <h3>Alternate Animation</h3>
+                <div class="moveBox">Moving Box</div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="navbtn">
+    <button class="btn1"><a href="chapter_19.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_21.html">Next</a></button>
+</div>
+</body>
+</html>

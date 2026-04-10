@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-14</title>
+    <link rel="stylesheet" href="./chapter_14.css">
+<style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+</style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 14</h1>
+        <h2>CSS Box ModelL</h2>
+    </div>
+<div class="topclass">
+        <div class="middleclass">
+            <h2>Table of Contents</h2>
+            <ol>
+                <li><a href="#boxSizing">14.1 Box Sizing</a></li>
+                <li><a href="#cssMargins">14.2 CSS Margins</a></li>
+                <li><a href="#cssOutline">14.3 CSS Outline</a></li>
+                <li><a href="#cssBorders">14.4 CSS Borders</a></li>
+                <li><a href="#cssPadding">14.5 CSS Padding</a></li>
+                <li><a href="#cssDimensions">14.6 Width & Height</a></li>
+            </ol>
+        </div>
+        <div class="middleclass">
+            <h1 style="color:#004d99;">Chapter 14: CSS Box Model</h1>
+            <div id="boxSizing" class="childclass">
+                <h3>14.1 Box Sizing</h3>
+                <p>
+                    The box-sizing property defines how element width and height are calculated.
+                </p>
+                <p>With “ content-box ” CSS, the padding and border are not
+                included in the total width and height of the element. </p>
+                <div class="demo-box border-box-model">
+                    Border Box Example
+                </div>
+                <div class="demo-box content-box-model">
+                    Content Box Example
+                </div>
+            </div>
+            <div id="cssMargins" class="childclass">
+                <h3>14.2 CSS Margins</h3>
+                <p>
+                    Margins create space outside elements.
+                </p>
+                <p>
+                  We have four CSS properties for the top, right, bottom, and
+                left sides.
+                1.margin-top
+                2.margin-right
+                3.margin-bottom
+                4.margin-left
+                </p>
+                <div class="margin-box auto-margin">
+                    Auto Margin Center
+                </div>
+                <div class="collapse-1">
+                    Margin Bottom 30px
+                </div>
+                <div class="collapse-2">
+                    Margin Top 20px
+                </div>
+            </div>
+            <div id="cssOutline" class="childclass">
+                <h3>14.3 CSS Outline</h3>
+                <p>
+                    Outline appears outside the border.
+                </p>
+                <p>The outline is usually drawn outside the border but doesn’t
+              take up space like borders.</p>
+                 <!-- Inline css -->
+                <div style=" margin-top: 10px;border: 2px solid #2c3e50;" class="outline-box">
+                    Outline Example
+                </div>
+            </div>
+            <div id="cssBorders" class="childclass">
+              <p>The border of an HTML element is the space between its
+            padding and its margins, as in the below picture.</p>
+                <h3>14.4 CSS Borders</h3>
+                <div class="border-style-solid">
+                    Solid Border
+                </div>
+                <div class="border-style-dashed">
+                    Dashed Border
+                </div>
+                <div class="border-style-dotted">
+                    Dotted Border
+                </div>
+                <div class="border-style-double">
+                    Double Border
+                </div>
+                <div class="radius-box">
+                    Border Radius Example
+                </div>
+            </div>
+            <div id="cssPadding" class="childclass">
+              <h3>We use “width” and “height” properties to set the content
+                  size of the elements. However, we must consider the box-sizing
+                  property to calculate the element's size.</h3>
+                <h3>14.5 CSS Padding</h3>
+                <div class="padding-visual">
+                    Padding Example
+                </div>
+            </div>
+            <div id="cssDimensions" class="childclass">
+                <h3>14.6 Width and Height</h3>
+                <div class="dimension-box">
+                    Scrollable Content<br>
+                    Item 1<br>
+                    Item 2<br>
+                    Item 3<br>
+                    Item 4<br>
+                    Item 5<br>
+                </div>
+            </div>
+        </div>
+    </div>
+  <div class="navbtn">
+    <button class="btn1"><a href="chapter_13.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_15.html">Next</a></button>
+</div>
+</body>
+</html>

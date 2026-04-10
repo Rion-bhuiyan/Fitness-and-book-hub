@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-5</title>
+    <link rel="stylesheet" href="./chapter_05.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 05</h1>
+        <h2>Web Forms</h2>
+    </div>
+    <div class="contentAndTopic">
+
+    <nav class="contents">
+        <h2 style="margin-bottom:10px;font-size:18px;border-bottom:1px solid #ddd;padding-bottom:5px;">Table of Contents</h2>
+
+        <ol >
+            <li>
+                <a href="#formElements">HTML Form Elements</a>
+                <ol>
+                    <li><a href="#inputLabel">Input & Label</a></li>
+                    <li><a href="#textarea">Textarea</a></li>
+                    <li><a href="#selectOption">Select & Option</a></li>
+                    <li><a href="#buttonElement">Button</a></li>
+                    <li><a href="#fieldsetLegend">Fieldset & Legend</a></li>
+                    <li><a href="#datalist">Datalist</a></li>
+                </ol>
+            </li>
+
+            <li>
+                <a href="#inputTypes">HTML Input Types</a>
+                <ol>
+                    <li><a href="#buttonTypes">Buttons</a></li>
+                    <li><a href="#textTypes">Texts</a></li>
+                    <li><a href="#numberTypes">Numbers</a></li>
+                    <li><a href="#optionTypes">Options</a></li>
+                    <li><a href="#fileType">Files</a></li>
+                    <li><a href="#dateTimeTypes">Date and Time</a></li>
+                    <li><a href="#colorType">Colors</a></li>
+                </ol>
+            </li>
+
+            <li><a href="#inputAttributes">HTML Input Attributes</a></li>
+            <li><a href="#formValidation">Form Validation</a></li>
+        </ol>
+    </nav>
+
+
+    <div class="topic">
+
+        <main class="main">
+
+            <form action="/submit_financial_data" method="POST">
+
+
+                <!-- Form Elements -->
+                <div id="formElements">
+             <!-- Inline css -->
+                    <h1 style="font-size:24px;margin-bottom:10px;color:#0d6efd;">5.1 HTML Form Elements</h1>
+                    <hr>
+                    <h3 style="color: brown;"">HTML Form Elements are used to collect user input such as text, passwords, emails, and selections in a web page form.</h3>
+
+                    <fieldset id="fieldsetLegend">
+
+                        <legend>Client Onboarding & Verification</legend>
+
+                        <div id="inputLabel">
+                            <label for="clientName">Client Full Name</label>
+                            <input
+                                type="text"
+                                id="clientName"
+                                name="clientName"
+                                placeholder="Enter full legal name"
+                                required>
+                        </div>
+
+
+                        <div id="textarea">
+                            <label for="notes">Compliance Notes</label>
+                            <textarea
+                                id="notes"
+                                name="notes"
+                                rows="4"
+                                placeholder="Document any instructions">
+                            </textarea>
+                        </div>
+
+
+                        <div id="selectOption">
+                            <label for="currency">Default Currency</label>
+                            <select id="currency" name="currency" required>
+
+                                <option selected disabled value="">
+                                    Select Currency
+                                </option>
+
+                                <option value="USD">USD</option>
+                                <option value="EUR">EUR</option>
+                                <option value="GBP">GBP</option>
+                                <option value="JPY">JPY</option>
+
+                            </select>
+                        </div>
+
+
+                        <div id="datalist">
+                            <label for="country">Country</label>
+
+                            <input
+                                list="countries"
+                                id="country"
+                                name="country"
+                                placeholder="Select country"
+                                required>
+
+                            <datalist id="countries">
+                                <option value="United States">
+                                <option value="United Kingdom">
+                                <option value="Germany">
+                                <option value="Japan">
+                                <option value="Singapore">
+                            </datalist>
+
+                        </div>
+
+                    </fieldset>
+
+                </div>
+
+
+
+                <!-- Input Types -->
+                <div id="inputTypes">
+
+                    <h1>5.2 HTML Input Types</h1>
+                    <hr>
+                    <h3 style="color: brown;">HTML Input Types are used to create different kinds of input fields like text, password, email, number, radio, and checkbox in a form.</h3>
+
+                    <fieldset>
+
+                        <legend>Security and Text Inputs</legend>
+
+                        <div class="input-group" id="textTypes">
+
+                            <div>
+                                <label for="pin">Password</label>
+                                <input
+                                    type="password"
+                                    id="pin"
+                                    name="pin"
+                                    minlength="6"
+                                    placeholder="Enter password"
+                                    required>
+                            </div>
+
+
+                            <div>
+                                <label for="supportEmail">Email</label>
+                                <input
+                                    type="email"
+                                    id="supportEmail"
+                                    name="supportEmail"
+                                    placeholder="Enter email"
+                                    required>
+                            </div>
+
+
+                            <div>
+                                <label for="website">Website</label>
+                                <input
+                                    type="url"
+                                    id="website"
+                                    name="website"
+                                    placeholder="https://example.com">
+                            </div>
+
+                        </div>
+
+                    </fieldset>
+
+
+
+                    <fieldset>
+
+                        <legend>Numerical Inputs</legend>
+
+                        <div class="input-group" id="numberTypes">
+
+                            <div>
+                                <label for="loanAmount">Loan Amount</label>
+                                <input
+                                    type="number"
+                                    id="loanAmount"
+                                    name="loanAmount"
+                                    min="5000"
+                                    max="1000000"
+                                    step="1000"
+                                    value="10000"
+                                    required>
+                            </div>
+
+
+                            <div>
+                                <label for="riskTolerance">Risk Level</label>
+                                <input
+                                    type="range"
+                                    id="riskTolerance"
+                                    name="riskTolerance"
+                                    min="0"
+                                    max="10"
+                                    value="5">
+                            </div>
+
+                        </div>
+
+                    </fieldset>
+
+
+
+                    <fieldset>
+
+                        <legend>Options and File Upload</legend>
+
+                        <div class="input-group">
+
+                            <div id="optionTypes">
+
+                                <label>Investment</label>
+
+                                <p>
+                                    <input type="checkbox" id="stocks" name="investment">
+                                    <label for="stocks">Stocks</label>
+                                </p>
+
+                                <p>
+                                    <input type="checkbox" id="bonds" name="investment">
+                                    <label for="bonds">Bonds</label>
+                                </p>
+
+                            </div>
+
+
+                            <div>
+
+                                <label>Document Type</label>
+
+                                <p>
+                                    <input type="radio" id="passport" name="docType">
+                                    <label for="passport">Passport</label>
+                                </p>
+
+                                <p>
+                                    <input type="radio" id="idcard" name="docType">
+                                    <label for="idcard">ID Card</label>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div id="fileType">
+
+                            <label for="documentUpload">Upload File</label>
+
+                            <input
+                                type="file"
+                                id="documentUpload"
+                                name="documentUpload"
+                                multiple>
+
+                        </div>
+
+                    </fieldset>
+
+
+
+                    <fieldset>
+
+                        <legend>Date and Color</legend>
+
+                        <div class="input-group" id="dateTimeTypes">
+
+                            <div>
+                                <label for="txDate">Date</label>
+                                <input type="date" id="txDate" name="txDate">
+                            </div>
+
+                            <div>
+                                <label for="openTime">Time</label>
+                                <input type="time" id="openTime" name="openTime">
+                            </div>
+
+                        </div>
+
+
+                        <div id="colorType">
+
+                            <label for="themeColor">Color</label>
+
+                            <input
+                                type="color"
+                                id="themeColor"
+                                name="themeColor">
+
+                        </div>
+
+                    </fieldset>
+
+                </div>
+
+
+
+                <!-- Attributes -->
+                <div id="inputAttributes">
+
+                    <h1>5.3 HTML Input Attributes</h1>
+                    <hr>
+                    <h3 style="color: brown;">HTML Input Attributes are used to define the properties of input elements such as type, name, value, placeholder, and required</h3>
+
+                    <fieldset>
+
+                        <div class="input-group">
+
+                            <div>
+                                <label for="bankName">Bank Name</label>
+                                <input
+                                    type="text"
+                                    id="bankName"
+                                    name="bankName"
+                                    value="SecureBank"
+                                    placeholder="Enter bank name"
+                                    autofocus>
+                            </div>
+
+
+                            <div>
+                                <label for="clientID">Client ID</label>
+                                <input
+                                    type="text"
+                                    id="clientID"
+                                    name="clientID"
+                                    value="SB90210"
+                                    readonly
+                                    disabled>
+                            </div>
+
+                        </div>
+
+
+                        <div class="button-group">
+
+                            <button type="button">Button</button>
+                            <button type="submit">Submit</button>
+                            <button type="reset">Reset</button>
+
+                        </div>
+
+                    </fieldset>
+
+                </div>
+
+
+
+                <!-- Validation -->
+                <div id="formValidation">
+
+                    <h1>5.4 Form Validation</h1>
+                    <hr>
+                    <h3 style="color: maroon;" >Form Validation is used to check if the user input is correct and complete before submitting the form</h3>
+
+                    <fieldset>
+
+                        <label for="requiredField">Required Field</label>
+
+                        <input
+                            type="text"
+                            id="requiredField"
+                            required>
+
+
+                        <label for="accNo">Account Number</label>
+
+                        <input
+                            type="text"
+                            id="accNo"
+                            minlength="10"
+                            maxlength="16"
+                            required>
+
+
+                        <label for="swiftCode">SWIFT Code</label>
+
+                        <input
+                            type="text"
+                            id="swiftCode"
+                            pattern="[A-Z]{6}[0-9A-Z]{2}([0-9A-Z]{3})?"
+                            required>
+
+                    </fieldset>
+
+                </div>
+
+
+            </form>
+
+        </main>
+
+    </div>
+
+</div>
+    <div class="navbtn">
+    <button class="btn1"><a href="chapter_04.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_06.html">Next</a></button>
+</div>
+</body>
+</html>

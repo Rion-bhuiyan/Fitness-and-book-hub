@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-17</title>
+    <link rel="stylesheet" href="./chapter_17.css">
+     <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+        }
+        .chapter-header h1:hover, .chapter-header h2:hover {
+            color: red;
+        }
+        .navbtn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 30px auto;
+            width: 90%;
+        }
+        .btn1, .btn2 {
+            padding: 8px 26px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .btn1 { background-color: red; }
+        .btn2 { background-color: green; }
+        .btn1 a, .btn2 a {
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+            background-color: #423d3d;
+            transform: translateY(-2px);
+        }
+        .btn2:hover {
+            background-color: rgb(163, 37, 37);
+            transform: translateY(-2px);
+        }
+        @media screen and (max-width: 768px) {
+            .chapter-header { padding: 20px 10px; }
+            .chapter-header h1 { font-size: 24px; }
+            .chapter-header h2 { font-size: 16px; }
+            .navbtn { gap: 10px; }
+            .btn1, .btn2 {
+                padding: 10px 25px;
+                font-size: 15px;
+            }
+        }
+        @media screen and (max-width: 480px) {
+            .chapter-header { padding: 15px 10px; }
+            .chapter-header h1 { font-size: 16px; }
+            .chapter-header h2 { font-size: 14px; }
+            .navbtn {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .btn1, .btn2 {
+                padding: 8px 26px;
+                font-size: 14px;
+                width: 70%;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 17</h1>
+        <h2>CSS Backgrounds</h2>
+    </div>
+    <div class="txtmiddle">
+        <h2>Table of Contents</h2>
+        <ol>
+            <li><a href="#bgProperties">Background Properties</a>
+                <ol>
+                    <li><a href="#bgColor" >Background Color</a></li>
+                    <li><a href="#bgImage">Background Image</a></li>
+                    <li><a href="#bgRepeat">Background Repeat</a></li>
+                    <li><a href="#bgPosition">Background Position</a></li>
+                    <li><a href="#bgSize">Background Size</a></li>
+                    <li><a href="#bgAttachment">Background Attachment</a></li>
+                </ol>
+            </li>
+            <li><a href="#gradients">Gradients</a>
+                <ol>
+                    <li><a href="#linearGrad">Linear Gradient</a></li>
+                    <li><a href="#radialGrad">Radial Gradient</a></li>
+                </ol>
+            </li>
+            <li><a href="#sprites">CSS Sprites</a></li>
+        </ol>
+    </div>
+    <!-- Inline css -->
+    <div class="txtchild" style="box-sizing:border-box;padding:20px;">
+        <div id="bgProperties">
+            <h1>17.1 Background Properties</h1>
+            <hr>
+           <!-- Inline css -->
+            <div  id="bgColor"><h3><img src="./image/3.images.jpg" alt=""></h3><div class="bgcolor" style="   padding: 20px;">Account Section Background</div></div>
+            <br>
+            <p>Background Image</p>
+            <div id="bgImage" ><h3>Background Image</h3><div class="bgimage"></div></div>
+            <div id="bgRepeat"><h3>Background Repeat</h3><div class="bgrepeat"></div></div>
+            <div id="bgPosition"><h3>Background Position</h3><div class="bgposition"></div></div>
+            <div id="bgSize"><h3>Background Size</h3><div class="bgcontain"></div><br><div class="bgcover"></div></div>
+            <div id="bgAttachment"><h3>Background Attachment</h3><div class="bgfixed">Scroll Content<br><br><br><br><br>End</div></div>
+        </div>
+        <div id="gradients">
+            <h1>17.2 Gradients</h1>
+            <hr>
+            <div id="linearGrad"><h3>Linear Gradient</h3><div class="linear">Header Gradient Example</div></div>
+            <div id="radialGrad"><h3>Radial Gradient</h3><div class="radial"></div></div>
+        </div>
+        <div id="sprites">
+            <h1>17.3 CSS Sprites</h1>
+            <hr>
+            <div class="spritebox">
+                <div class="sprite home"></div>
+                <div class="sprite settings"></div>
+                <div class="sprite user"></div>
+            </div>
+        </div>
+    </div>
+    <div class="navbtn">
+        <button class="btn1"><a href="chapter_16.html">Previous</a></button>
+        <button class="btn2"><a href="chapter_18.html">Next</a></button>
+    </div>
+</body>
+</html>

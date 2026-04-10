@@ -1,0 +1,183 @@
+body {
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: #eef2f7;
+}
+.Animationstop {
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    background: gold;
+    box-sizing: border-box;
+}
+.Animationstop h1 {
+    margin: 0;
+    font-size: 34px;
+}
+.Animationstop p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.contentAndTopic {
+    width: 100%;
+    overflow: hidden;
+}
+.Animationsmiddle {
+    width: 25%;
+    float: left;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+.Animationsmiddle a {
+    text-decoration: none;
+    color: black;
+}
+.Animationsmiddle a:hover {
+    color: #ee0979;
+}
+.Animationschildlast {
+    width: 75%;
+    float: left;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+.transitionBox {
+    width: 200px;
+    padding: 20px;
+    margin-top: 15px;
+    text-align: center;
+    color: white;
+    background: #ee0979;
+}
+.basicBox {
+    transition: 0.3s;
+}
+.basicBox:hover {
+    background: #ff6a00;
+    transform: scale(1.1);
+}
+.delayBox {
+    transition: 0.5s;
+    transition-delay: 0.4s;
+}
+.delayBox:hover {
+    width: 260px;
+}
+.timingArea {
+    margin-top: 15px;
+}
+.timingItem {
+    width: 120px;
+    padding: 15px;
+    background: #ff6a00;
+    color: white;
+    margin-top: 10px;
+    transition: 0.5s;
+}
+.linearItem:hover {
+    transition-timing-function: linear;
+    transform: translateX(60px);
+}
+.easeItem:hover {
+    transition-timing-function: ease;
+}
+.shorthandBox {
+    transition: all 0.4s ease-in-out;
+}
+.shorthandBox:hover {
+    background: #ff6a00;
+    transform: scale(1.15);
+}
+.alertBox {
+    width: 200px;
+    padding: 15px;
+    background: red;
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+    animation: pulseAnim 1s infinite alternate;
+}
+@keyframes pulseAnim {
+    from {
+        opacity: 0.5;
+        transform: scale(1);
+    }
+   to {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+.loaderBox {
+    width: 40px;
+    height: 40px;
+    border: 5px solid #ccc;
+    border-top: 5px solid #ee0979;
+    border-radius: 50%;
+    margin-top: 15px;
+    animation: spinAnim 1s linear infinite;
+}
+@keyframes spinAnim {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+.moveBox {
+    width: 150px;
+    padding: 15px;
+    background: #ff6a00;
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+    animation: moveAnim 2s infinite alternate;
+}
+@keyframes moveAnim {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(120px);
+    }
+}
+@media screen and (max-width: 768px) {
+    .Animationsmiddle {
+        width: 100%;
+        float: none;
+    }
+   .Animationschildlast {
+        width: 100%;
+        float: none;
+    }
+}
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .Animationstop {
+        padding: 25px 10px;
+    }
+
+    .Animationstop h1 {
+        font-size: 22px;
+    }
+
+    .Animationsmiddle {
+        padding: 15px;
+    }
+
+    .Animationschildlast {
+        padding: 15px;
+    }
+
+    .transitionBox {
+        width: 100%;
+    }
+
+}

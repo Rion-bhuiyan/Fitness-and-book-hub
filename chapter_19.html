@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-19</title>
+    <link rel="stylesheet" href="./chapter_19.css">
+    <style>
+        .chapter-header {
+             background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 19</h1>
+        <h2>CSS Layout</h2>
+    </div>
+    <!-- Inline css -->
+    <div class="Designingmiddle">
+    <div class="Designingchild contents" style="background:white" ">
+        <h2 style="margin: 0px;">Table of Contents</h2>
+        <ol>
+            <li><a href="#cssPosition">CSS Position</a>
+                <ol>
+                    <li><a href="#posStatic">Static</a></li>
+                    <li><a href="#posRelative">Relative</a></li>
+                    <li><a href="#posAbsolute">Absolute</a></li>
+                    <li><a href="#posFixed">Fixed</a></li>
+                    <li><a href="#posSticky">Sticky</a></li>
+                </ol>
+            </li>
+            <li><a href="#cssFloat">CSS Float</a></li>
+            <li><a href="#cssZIndex">CSS Z-Index</a></li>
+            <li><a href="#cssFlexbox">CSS Flexbox</a>
+                <ol>
+                    <li><a href="#flexContainer">Flex Container</a></li>
+                    <li><a href="#flexItems">Flex Items</a></li>
+                </ol>
+            </li>
+            <li><a href="#cssGrid">CSS Grid</a>
+                <ol>
+                    <li><a href="#gridContainer">Grid Container</a></li>
+                    <li><a href="#gridItems">Grid Items</a></li>
+                </ol>
+            </li>
+            <li><a href="#cssAlignment">CSS Alignment</a></li>
+        </ol>
+    </div>
+    <div class="Designingchild topic">
+        <div id="cssPosition" class="section">
+            <h1>19.1 CSS Position (UI Control)</h1>
+            <hr>
+            <p>Controls how elements are positioned in the document flow. Essential for sticky headers, badges, and overlays.</p>
+            <div class="pos-container">
+                <div class="pos-sticky">Sticky Header</div>
+                <p class="pos-static">Static: Default flow position.</p>
+                <p class="pos-relative">Relative: Shifted from normal position.</p>
+                <div class="pos-absolute">Absolute Position Box</div>
+                <p style="height:200px;"></p>
+            </div>
+        </div>
+        <div id="cssFloat" class="section">
+            <h1>19.2 CSS Float</h1>
+            <hr>
+            <div class="clearfix">
+                <div class="float-box">Float Left</div>
+                <div class="float-box">Float Right</div>
+                <p>This text wraps around floated elements. Float allows layout positioning.</p>
+            </div>
+        </div>
+        <div id="cssZIndex" class="section">
+            <h1>19.3 CSS Z-Index</h1>
+            <hr>
+            <div class="z-stack">
+                <div class="z-box z-1">Layer 1</div>
+                <div class="z-box z-2">Layer 2</div>
+                <div class="z-box z-3">Layer 3</div>
+            </div>
+        </div>
+        <div id="cssFlexbox" class="section">
+            <h1>19.4 CSS Flexbox</h1>
+            <hr>
+            <div class="flex-container">
+                <div class="flex-item">Home</div>
+                <div class="flex-item">About</div>
+                <div class="flex-item">Services</div>
+                <div class="flex-item">Contact</div>
+            </div>
+        </div>
+        <div id="cssGrid" class="section">
+            <h1>19.5 CSS Grid</h1>
+            <hr>
+            <div class="grid-container">
+                <div class="grid-item grid-header">Header</div>
+                <div class="grid-item grid-sidebar">Sidebar</div>
+                <div class="grid-item">Content 1</div>
+                <div class="grid-item">Content 2</div>
+                <div class="grid-item">Content 3</div>
+                <div class="grid-item">Content 4</div>
+            </div>
+        </div>
+        <div id="cssAlignment" class="section">
+            <h1>19.6 CSS Alignment</h1>
+            <hr>
+            <div class="align-container">
+                <div class="align-box">Center Box</div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="navbtn">
+    <button class="btn1"><a href="chapter_18.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_20.html">Next</a></button>
+</div>
+</body>
+</html>

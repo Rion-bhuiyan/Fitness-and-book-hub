@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-11</title>
+    <link rel="stylesheet" href="./chapter_11.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 11</h1>
+        <h2>CSS Fundamentals</h2>
+    </div>
+    <div class="middle-class">
+
+        <nav class="contents">
+
+            <h2 style="font-size: 18px; margin-bottom: 15px;">Table of Contents</h2>
+
+            <ol style="padding-left: 18px;">
+
+                <li>
+                    <a href="#topic1">CSS Syntax</a>
+                </li>
+
+                <li>
+                    <a href="#topic2">CSS Units</a>
+                </li>
+
+                <li>
+                    <a href="#topic3">Shorthand Properties</a>
+                </li>
+
+                <li>
+                    <a href="#topic4">CSS Placement</a>
+                </li>
+
+                <li>
+                    <a href="#topic5">User Agent Styles</a>
+                </li>
+
+            </ol>
+
+        </nav>
+
+<!-- Inline css -->
+
+        <main class="topic" style="padding: 25px;border-radius: 6px;border: 1px solid #ddd;">
+
+
+            <section id="topic1" class="child-class">
+
+                <h1 style="font-size: 22px;margin-bottom: 10px;color: #0b5ed7;"
+                            >11.1 CSS Syntax</h1>
+
+                <hr>
+
+                <p>
+                    CSS is used to style HTML elements. A CSS rule contains a selector and declaration block.
+                </p>
+
+                <pre>
+                selector {
+                    property: value;
+                }
+                </pre>
+
+                <pre>
+                h1 {
+                    color: blue;
+                    font-size: 24px;
+                }
+                </pre>
+
+            </section>
+
+
+
+            <section id="topic2" class="child-class">
+
+                <h1>11.2 CSS Units</h1>
+
+                <hr>
+
+                <div class="unit-box">
+
+                    <p class="px-unit">
+                        This text uses pixel unit
+                    </p>
+
+                </div>
+
+
+                <div class="unit-box">
+
+                    <p class="rem-unit">
+                        This text uses rem unit
+                    </p>
+
+                </div>
+
+            </section>
+
+
+
+            <section id="topic3" class="child-class">
+
+                <h1>11.3 Shorthand Properties</h1>
+
+                <hr>
+
+                <pre>
+                margin: 20px;
+                padding: 10px 15px;
+                border: 2px solid black;
+                </pre>
+
+            </section>
+
+
+
+            <section id="topic4" class="child-class">
+
+                <h1>11.4 CSS Placement</h1>
+
+                <hr>
+
+                <p style="color:red;">
+                    Inline CSS example
+                </p>
+
+                <pre>
+                &lt;style&gt;
+                h1 {
+                    color: green;
+                }
+                &lt;/style&gt;
+                </pre>
+
+                <pre>
+                &lt;link rel="stylesheet" href="style.css"&gt;
+                </pre>
+
+            </section>
+
+
+
+            <section id="topic5" class="child-class">
+
+                <h1>11.5 User Agent Styles</h1>
+
+                <hr>
+
+                <p>
+                    Browsers apply default styles to elements. These styles can be changed using CSS.
+                </p>
+
+                <pre>
+                body {
+                    margin: 0;
+                }
+                </pre>
+
+            </section>
+
+
+
+        </main>
+
+    </div>
+
+     
+    <div class="navbtn">
+    <button class="btn1"><a href="chapter_10.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_12.html">Next</a></button>
+</div>
+</body>
+</html>

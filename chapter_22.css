@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    height: 0;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: #f2f5f9;
+}
+.Responsivetop {
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    background: whitesmoke;
+    box-sizing: border-box;
+    border-radius: 2px solid red;
+}
+.Responsivetop h1 {
+    margin: 0;
+    font-size: 32px;
+}
+.Responsivetop p {
+    margin-top: 10px;
+    font-size: 20px;
+}
+.contentWrap {
+    width: 100%;
+}
+.Responsivemiddle {
+    width: 25%;
+    float: left;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+.Responsivemiddle a {
+    text-decoration: none;
+    color: black;
+}
+.Responsivemiddle a:hover {
+    color: #11998e;
+}
+.Responsivechild {
+    width: 75%;
+    float: left;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+.rwdImageDemo {
+    margin-top: 15px;
+    padding: 40px;
+    text-align: center;
+    background: #96d6db;
+}
+.codeBox {
+    background: #ecf0f1;
+    padding: 10px;
+    overflow-x: auto;
+}
+.mediaBox {
+    width: 200px;
+    padding: 20px;
+    background: #11998e;
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+.gridWrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+.gridCard {
+    flex: 200px;
+    background: #38ef7d;
+    padding: 20px;
+    text-align: center;
+    color: black;
+}
+.strategyBox {
+    margin-top: 15px;
+    padding: 22px;
+    background: #11998e;
+    color: white;
+}
+.desktopBox {
+    background: #0b8457;
+}
+@media screen and (max-width: 768px) {
+
+    .Responsivemiddle {
+        width: 100%;
+        float: none;
+    }
+  .Responsivechild {
+        width: 100%;
+        float: none;
+    }
+    .mediaBox {
+        background: #f39c12;
+    }
+}
+@media screen and (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    .Responsivetop {
+        padding: 25px 10px;
+    }
+    .Responsivetop h1 {
+        font-size: 22px;
+    }
+    .Responsivemiddle {
+        padding: 15px;
+    }
+    .Responsivechild {
+        padding: 15px;
+    }
+    .mediaBox {
+        background: #e74c3c;
+    }
+}

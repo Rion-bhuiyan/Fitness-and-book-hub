@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-12</title>
+    <link rel="stylesheet" href="chapter_12.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .chapter-header h1:hover,
+        .chapter-header h2:hover {
+            color: red;
+        }
+
+        .navbtn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 30px auto;
+            width: 90%;
+        }
+
+        .btn1,
+        .btn2 {
+            padding: 8px 26px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn1 { background-color: red; }
+        .btn2 { background-color: green; }
+
+        .btn1 a,
+        .btn2 a {
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+
+        .btn1:hover {
+            background-color: #423d3d;
+            transform: translateY(-2px);
+        }
+
+        .btn2:hover {
+            background-color: rgb(163, 37, 37);
+            transform: translateY(-2px);
+        }
+
+        @media screen and (max-width: 768px) {
+            .chapter-header h1 { font-size: 24px; }
+            .chapter-header h2 { font-size: 16px; }
+
+            .btn1,
+            .btn2 {
+                padding: 10px 25px;
+                font-size: 15px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header h1 { font-size: 16px; }
+            .chapter-header h2 { font-size: 14px; }
+
+            .navbtn {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .btn1,
+            .btn2 {
+                width: 70%;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="chapter-header">
+    <h1>CHAPTER 12</h1>
+    <h2>CSS Selectors</h2>
+</div>
+
+<div class="middle-parent">
+    <div class="middle-child">
+
+        <div class="child-parent">
+            <div class="child-child">
+                <h2>Table of Contents</h2>
+                <ol>
+                    <li>
+                        <a href="#basicSelectors">
+                            Basic Selectors (Universal, Type, ID, Class)
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#pseudoClasses">
+                            CSS Pseudo-Classes
+                        </a>
+                        <ol>
+                            <li><a href="#linkStatus">Status of Links</a></li>
+                            <li><a href="#cursorInteraction">Cursor Interaction</a></li>
+                            <li><a href="#elementStatus">Status of Elements</a></li>
+                            <li><a href="#formValidation">Form Validation</a></li>
+                            <li><a href="#childElements">Child Elements</a></li>
+                            <li><a href="#typeElements">Type of Elements</a></li>
+                            <li><a href="#otherPseudo">Other Pseudo-classes</a></li>
+                        </ol>
+                    </li>
+
+                    <li><a href="#pseudoElements">CSS Pseudo-Elements</a></li>
+                    <li><a href="#combinedSelectors">CSS Combined Selectors</a></li>
+                    <li><a href="#attributeSelectors">CSS Attribute Selectors</a></li>
+                    <li><a href="#grouping">Selector Grouping</a></li>
+                </ol>
+            </div>
+        </div>
+
+
+        <div class="child-parent">
+            <div class="child-child">
+                <div id="basicSelectors">
+
+                    <h1>12.1 - 12.5 Basic Selectors</h1>
+                    <hr>
+                    <div class="child-parent">
+                        <div class="child-child">
+                            <h3>12.1 Universal Selector (*)</h3>
+                            <p>
+                                The * selector applies a style to ALL elements.
+                                We use it to reset basic formatting.
+                            </p>
+                        </div>
+                    </div>
+                    <h3>12.2 Type Selector (Element Name)</h3>
+                    <p>
+                        Targeting all h3 elements to apply the corporate Bank Blue color.
+                    </p>
+                    <h3 id="main-heading">
+                        12.3 ID Selector (#unique)
+                    </h3>
+                    <p>
+                        This heading uses #main-heading because it is the unique title of this section.
+                    </p>
+                    <h3>12.4 Class Selector (.class)</h3>
+                    <p>
+                        Account Balance:
+                        <span class="child-parent child-child">
+                            $1,250.00
+                        </span>
+                    </p>
+                    <h3>12.5 Multiple-Class Selector (.class1.class2)</h3>
+                    <p>
+                        Overdraft Account:
+                        <span class="child-parent child-child">
+                            -$50.00
+                        </span>
+                    </p>
+                </div>
+                <hr>
+                <div id="pseudoClasses">
+                    <h1>12.6 CSS Pseudo-Classes (State & Interaction)</h1>
+                    <hr>
+                    <div id="linkStatus">
+                        <h3>12.6.1 Status of Links (:link, :visited)</h3>
+                        <p>
+                            <a href="#">View Daily Audit Log</a>
+                            (Blue: Unvisited | Purple: Visited)
+                        </p>
+                    </div>
+                    <div id="cursorInteraction">
+                        <h3>12.6.2 Cursor Interaction (:hover, :active)</h3>
+                        <button style="border:none;padding:8px 12px;border-radius:4px;cursor:pointer;">Hover to Authorize</button>
+                        <p>
+                            Hovering changes color and clicking shrinks the button slightly.
+                        </p>
+                    </div>
+                    <div id="elementStatus">
+                        <h3>12.6.3 Status of Elements (:enabled, :disabled, :checked)</h3>
+                        <input type="text" disabled value="Archived Account (Disabled)">
+                       <br>
+                        <input type="checkbox" checked>
+                        <label>I agree to the Terms</label>
+                 </div>
+                    <div id="formValidation">
+                      <h3>12.6.4 Form Validation (:invalid, :required)</h3>
+                        <input type="email" required placeholder="Enter Email (Required)">
+                        <p>
+                            Invalid input will show validation style.
+                        </p>
+                    </div>
+                   <div id="childElements">
+                        <h3>12.6.5 Child Elements (:first-child, :nth-child)</h3>
+                        <ul>
+                            <li>Transaction ID</li>
+                            <li>TXN-001</li>
+                            <li>TXN-002</li>
+                            <li>TXN-003</li>
+                            <li>TXN-004</li>
+                        </ul>
+                    </div>
+                    <div id="typeElements">
+                        <h3>12.6.6 Type of Elements (:first-of-type)</h3>
+                        <div>
+                            <p>First paragraph inside this div.</p>
+                            <p>Second paragraph inside this div.</p>
+                        </div>
+                    </div>
+                    <div id="otherPseudo">
+
+                        <h3>12.6.7 Others (:empty, :not)</h3>
+
+                        <p></p>
+
+                        <p>This paragraph is visible.</p>
+
+                    </div>
+                </div>
+                <hr>
+                <div id="pseudoElements">
+
+                    <h1>12.7 CSS Pseudo-Elements (Content Injection)</h1>
+                    <hr>
+                    <p>
+                        WARNING: Authorized Access Only.
+                        This system is monitored.
+                    </p>
+                    <p>500.00</p>
+                </div>
+                <hr>
+                <div id="combinedSelectors">
+                    <h1>12.8 CSS Combined Selectors (Relationships)</h1>
+                    <hr>
+                    <div class="child-parent">
+                        <div class="child-child">
+                            <h3>12.8.2 Child Selector (>)</h3>
+                            <p>
+                                This paragraph is a direct child example.
+                            </p>
+                        </div>
+                    </div>
+                    <h3>12.8.3 Adjacent Sibling Selector (+)</h3>
+                    <p>
+                        Paragraph immediately follows heading example.
+                    </p>
+                </div>
+                <hr>
+                <div id="attributeSelectors">
+
+                    <h1>12.9 CSS Attribute Selectors (Data Attributes)</h1>
+                    <hr>
+                    <h3>Password Input</h3>
+                    <input type="password" placeholder="Password Input">
+                    <br><br>
+                    <a href="https://secure.bank.com">
+                        https://secure.bank.com
+                    </a>
+                    <br>
+                    <a href="http://unsecure.site.com">
+                        http://unsecure.site.com
+                    </a>
+                </div>
+                <hr>
+               <div id="grouping">
+                    <h1>12.10 Selector Grouping</h1>
+                    <hr>
+                  <p>
+                        Grouping selectors allows applying styles to multiple elements.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="navbtn">
+    <button class="btn1"><a href="chapter_11.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_13.html">Next</a></button>
+</div>
+
+</body>
+</html>

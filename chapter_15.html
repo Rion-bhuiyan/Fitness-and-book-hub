@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-15</title>
+    <link rel="stylesheet" href="./chapter_15.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            /* background-color: ; */
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 15</h1>
+        <h2>HTML Colors</h2>
+    </div>
+    <div class="topclass">
+        <div class="middleclass">
+            <h2>Table of Contents</h2>
+            <ol>
+                <li><a href="#colorNames">15.1 Color Names</a></li>
+                <li><a href="#hexColors">15.2 Hex Colors</a></li>
+                <li><a href="#rgbColors">15.3 RGB Colors</a></li>
+                <li><a href="#greyColors">15.4 Grey Colors</a></li>
+            </ol>
+        </div>
+        <div class="middleclass">
+            <!-- Inline css -->
+            <h1 style="color:#004d99;">Chapter 15: HTML Colors</h1>
+            <div id="colorNames" class="childclass">
+                <h3>15.1 Color Names</h3>
+                <p>HTML supports standard color names for quick and simple color usage.</p>
+                <div class="swatch-container">
+                    <div class="color-swatch name-red">
+                        Red<br>(Stop)
+                    </div>
+                    <div class="color-swatch name-green">
+                        Green<br>(Go)
+                    </div>
+                    <div class="color-swatch name-blue">
+                        Blue<br>(Info)
+                    </div>
+                </div>
+            </div>
+            <div id="hexColors" class="childclass">
+                <h3>15.2 Hex Colors</h3>
+                <p>Hex colors provide precise color control for professional design.</p>
+                <div class="swatch-container">
+                    <div class="color-swatch hex-brand">
+                        Brand Blue<br>#004d99
+                    </div>
+                    <div class="color-swatch hex-success">
+                        Success<br>#00a04d
+                    </div>
+                    <div class="color-swatch hex-alert">
+                        Alert<br>#cc0000
+                    </div>
+                </div>
+            </div>
+            <div id="rgbColors" class="childclass">
+                <h3>15.3 RGB Colors</h3>
+                <p>RGB and RGBA define colors using intensity and transparency.</p>
+                <div class="swatch-container">
+                    <div class="color-swatch rgb-primary">
+                        RGB Solid<br>rgb(0,77,153)
+                    </div>
+                    <div class="color-swatch rgba-overlay">
+                        RGBA Alpha<br>0.5 Opacity
+                    </div>
+                </div>
+            </div>
+            <div id="greyColors" class="childclass">
+                <h3>15.4 Grey Colors</h3>
+                <p>Grey colors are used for structure, borders, and background.</p>
+                <div class="swatch-container">
+                    <div class="color-swatch grey-light">
+                        Background<br>#f0f4f8
+                    </div>
+                    <div class="color-swatch grey-medium">
+                        Border<br>#cccccc
+                    </div>
+                    <div class="color-swatch grey-dark">
+                        Text<br>#333333
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="navbtn">
+    <button class="btn1"><a href="chapter_14.html">Previous</a></button>
+    <button class="btn2"><a href="chapter_16.html">Next</a></button>
+</div>
+</body>
+</html>

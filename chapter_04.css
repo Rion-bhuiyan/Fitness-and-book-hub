@@ -1,0 +1,165 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+background:#f4f6f9;
+color:#222;
+line-height:1.6;
+}
+
+.top{
+background:#004d99;
+color:#fff;
+padding:40px 20px;
+text-align:center;
+}
+
+.top h1{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.top h2{
+font-size:20px;
+font-weight:400;
+}
+
+.middle nav li{
+margin:6px 0;
+}
+
+.middle nav a{
+text-decoration:none;
+color:#333;
+font-size:18px;
+}
+
+
+.middle-child{
+/* display: flex; */
+width:72%;
+background:#fff;
+padding:30px;
+border-radius:6px;
+box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.middle-child h1{
+font-size:24px;
+margin-bottom:10px;
+color:#004d99;
+}
+
+.middle-child h2{
+font-size:18px;
+margin-top:20px;
+margin-bottom:10px;
+color:#003366;
+}
+
+.middle-child p{
+margin-bottom:12px;
+}
+
+details{
+border:1px solid #004d99;
+border-radius:5px;
+padding:12px;
+margin:15px 0;
+background:#f0f4f8;
+}
+
+summary{
+font-weight:bold;
+cursor:pointer;
+color:#004d99;
+}
+
+figure{
+border:1px solid #ccc;
+padding:15px;
+margin:20px 0;
+text-align:center;
+background:#fff;
+}
+
+figure img{
+max-width:100%;
+height:auto;
+}
+ol li a:hover{
+    color: rgb(41, 24, 117);
+}
+
+figcaption{
+font-style:italic;
+font-size:14px;
+color:#555;
+margin-top:10px;
+border-top:1px dashed #ddd;
+padding-top:6px;
+}
+
+header,section,article,aside,footer{
+margin:15px 0;
+padding:15px;
+border-radius:5px;
+}
+
+header{
+background:#f9f9f9;
+border:1px solid #e0e0e0;
+}
+
+section{
+background:#fffde7;
+border:1px solid #ccc;
+}
+
+article{
+background:#e6f2ff;
+border:1px solid #ccc;
+}
+
+aside{
+background:#ffe0e0;
+border:1px solid #c00;
+}
+
+footer{
+background:#f0f4f8;
+border:1px solid #e0e0e0;
+}
+
+@media(max-width:768px){
+.middle{
+flex-direction:column;
+}
+.middle nav,
+.middle-child{
+width:100%;
+}
+}
+
+@media(max-width:480px){
+.top{
+padding:25px 15px;
+}
+.top h1{
+font-size:24px;
+}
+.top h2{
+font-size:16px;
+}
+.middle{
+padding:0 15px;
+}
+.middle-child{
+padding:20px;
+}
+}

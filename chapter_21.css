@@ -1,0 +1,144 @@
+
+/* Sohoje bhojar jonno color declare */
+:root {
+    --primaryColor: #1e3c72;
+    --secondaryColor: #2a5298;
+    --lightBg: #f4f7fb;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--lightBg);
+}
+
+.Advancedcsstop {
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(to right, var(--primaryColor), var(--secondaryColor));
+    box-sizing: border-box;
+}
+
+.Advancedcsstop h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.Advancedcsstop p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.contentWrap {
+    width: 100%;
+    overflow: hidden;
+}
+
+.Advancedcssmiddle {
+    width: 25%;
+    float: left;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+
+.Advancedcssmiddle a {
+    text-decoration: none;
+    color: black;
+}
+
+.Advancedcssmiddle a:hover {
+    color: var(--primaryColor);
+}
+
+.Advancedcsschild {
+    width: 75%;
+    float: left;
+    padding: 25px;
+    background: white;
+    box-sizing: border-box;
+}
+
+.Advancedcsschild h1 {
+    margin-bottom: 10px;
+}
+
+.Advancedcsschild hr {
+    margin-bottom: 20px;
+}
+
+.variableBox {
+    width: 200px;
+    padding: 20px;
+    background: var(--primaryColor);
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.gradientBox {
+    width: 250px;
+    padding: 30px;
+    background: radial-gradient(circle, #ff512f, #dd2476);
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.filterImage {
+    width: 300px;
+    margin-top: 15px;
+    /* filter graycale mease white and blue  */
+    filter: grayscale(100%);
+    transition: 0.4s;
+}
+
+
+.shadowBox {
+    width: 220px;
+    padding: 25px;
+    /* background: white; */
+    background-image: url(./image/5.image-film.htm);
+    text-align: center;
+    margin-top: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.clipBox {
+    width: 200px;
+    height: 200px;
+    background: blue;
+    margin-top: 15px;
+}
+@media screen and (max-width: 768px) {
+    .Advancedcssmiddle {
+        width: 100%;
+        float: none;
+    }
+    .Advancedcsschild {
+        width: 100%;
+        float: none;
+    }
+}
+@media screen and (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    .Advancedcsstop {
+        padding: 25px 10px;
+    }
+    .Advancedcsstop h1 {
+        font-size: 22px;
+    }
+    .Advancedcssmiddle {
+        padding: 15px;
+    }
+    .Advancedcsschild {
+        padding: 15px;
+    }
+    .filterImage {
+        width: 100%;
+    }
+}

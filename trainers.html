@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FitLife Gym Website</title>
+        <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="./css/trainers.css">
+        <style>
+            /* Internal CSS */
+            *{
+                margin: 0;
+                padding: 0;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                box-sizing: border-box;
+            }
+            .top-nav{
+                padding: 15px 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background-color: #0f172a;
+                color: white;
+                /* position: fixed; */
+                top: 0;
+                left: 0;
+                width: 100%;
+                /* position: fixed; */
+                
+                /* border: 1px solid navajowhite; */
+                /* border-radius: 10px solid white; */
+            }
+            .logo {
+                font-size: 20px;
+                font-weight: bold;
+                color: #10B981;
+
+            }
+            .logo:hover{
+                color: aqua;
+            }
+            .nav{
+                list-style: none;
+                display: flex;
+                gap:16px;
+            }
+            .nav a{
+                color: white;
+                text-decoration: none;
+                font-size: 20px;
+                
+            }
+
+            .nav a:hover{
+                color: aqua;
+            }
+
+          
+            @media(max-width:480px)
+            {
+                .top-nav{
+                    flex-direction: column;
+                }
+                .nav{
+                    flex-direction: column;
+                    margin-top: 8px;
+                    width: 100%;
+                }
+                .nav li{
+                 width: 100%;
+                }
+
+               .nav a{
+                display: block;
+                padding: 12px 0px;
+                border-bottom: 1px solid #ccc; 
+                text-align: center;
+               }
+               .nav a:last-child{
+               border-bottom: none; 
+           }
+            }
+        </style>
+    </head>
+    <body>
+        <header class="top-nav">
+        <div class="logo">FitLife Gym</div>
+
+        <nav>
+            <ul class="nav">
+                <li style="padding-left: 8px;"><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="book.html" class="book-btn">Book</a></li>
+            </ul>
+        </nav>
+      </header>
+      <main>
+         <section class="trainer-top">
+        <div class="trainer-middle">
+
+            <h1 class="trainer-title">Our Professional Trainers</h1>
+
+            <p class="trainer-c">
+                At <strong>FitLife Gym</strong>, our trainers are more than just instructors — they are mentors, motivators, and transformation experts.
+            </p>
+
+            <p class="trainer-c">
+                Each of our trainers is certified, experienced, and passionate about fitness. They work closely with every member to understand individual goals and create personalized workout plans that deliver real, visible results.
+            </p>
+
+            <p class="trainer-c">
+                Whether you're a beginner starting your fitness journey or an advanced athlete looking to level up, our trainers provide the guidance, support, and motivation you need to succeed.
+            </p>
+
+            <h2 class="trainer-subtitle">What Our Trainers Offer</h2>
+
+            <ul class="trainer-list">
+                <li>One-on-One Personal Training</li>
+                <li>Customized Workout Plans</li>
+                <li>Strength & Muscle Building Programs</li>
+                <li>Fat Loss & Body Transformation Guidance</li>
+                <li>Nutrition & Lifestyle Coaching</li>
+                <li>Continuous Motivation & Progress Tracking</li>
+            </ul>
+
+            <p class="trainer-highlight">
+                Train with the best. Train with FitLife Gym.
+            </p>
+            <a style="color: #fff; padding: 10px; display: inline-block; background-color: rgb(17, 59, 112); font-size: 14px;text-decoration: none;border: 5px solid rgb(20, 135, 135); margin-top: 15px;" href="join.html" class="btn">Join Now</a>
+
+
+        </div>
+    </section>
+      </main>
+    
+    </body>
+    </html>

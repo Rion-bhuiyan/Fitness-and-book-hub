@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-16</title>
+    <link rel="stylesheet" href="./chapter_16.css">
+    <style>
+        .chapter-header {
+            background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+        }
+        .chapter-header h1:hover, .chapter-header h2:hover {
+            color: red;
+        }
+        .navbtn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 30px auto;
+            width: 90%;
+        }
+        .btn1, .btn2 {
+            padding: 8px 26px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .btn1 { background-color: red; }
+        .btn2 { background-color: green; }
+        .btn1 a, .btn2 a {
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+            background-color: #423d3d;
+            transform: translateY(-2px);
+        }
+        .btn2:hover {
+            background-color: rgb(163, 37, 37);
+            transform: translateY(-2px);
+        }
+        @media screen and (max-width: 768px) {
+            .chapter-header { padding: 20px 10px; }
+            .chapter-header h1 { font-size: 24px; }
+            .chapter-header h2 { font-size: 16px; }
+            .navbtn { gap: 10px; }
+            .btn1, .btn2 {
+                padding: 10px 25px;
+                font-size: 15px;
+            }
+        }
+        @media screen and (max-width: 480px) {
+            .chapter-header { padding: 15px 10px; }
+            .chapter-header h1 { font-size: 16px; }
+            .chapter-header h2 { font-size: 14px; }
+            .navbtn {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .btn1, .btn2 {
+                padding: 8px 26px;
+                font-size: 14px;
+                width: 70%;
+                margin: 8px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 16</h1>
+        <h2>Introduction to HTML</h2>
+    </div>
+    <div class="txtmiddle">
+        <h2>Table of Contents</h2>
+        <ol>
+            <li>
+                <a href="#textRendering">Text Rendering</a>
+                <ol>
+                    <li><a href="#settingColor">Setting Color</a></li>
+                    <li><a href="#textDecoration">Text Decoration</a></li>
+                    <li><a href="#textTransform">Text Transform</a></li>
+                    <li><a href="#whitespace">Handling Whitespaces</a></li>
+                    <li><a href="#textOverflow">Text Overflow</a></li>
+                    <li><a href="#wordWrap">Word Wrap & Break</a></li>
+                </ol>
+            </li>
+            <li>
+                <a href="#textSpacing">Text Spacing</a>
+                <ol>
+                    <li><a href="#letterSpacing">Letter Spacing</a></li>
+                    <li><a href="#wordSpacing">Word Spacing</a></li>
+                    <li><a href="#lineHeight">Line Height</a></li>
+                </ol>
+            </li>
+            <li>
+                <a href="#textPosition">Text Position</a>
+                <ol>
+                    <li><a href="#textAlign">Text Align</a></li>
+                    <li><a href="#textIndent">Text Indent</a></li>
+                </ol>
+            </li>
+            <li>
+                <a href="#cssFonts">CSS Fonts</a>
+                <ol>
+                    <li><a href="#fontFamily">Font Family</a></li>
+                    <li><a href="#fontSize">Font Size</a></li>
+                    <li><a href="#fontWeight">Font Weight</a></li>
+                    <li><a href="#fontStyle">Font Style</a></li>
+                    <li><a href="#fontVariant">Font Variant</a></li>
+                    <li><a href="#fontFace">Font Face</a></li>
+                </ol>
+            </li>
+        </ol>
+    </div>
+    <!-- Inline css -->
+    <div class="txtchild" style=" box-sizing: border-box; padding: 20px;">
+        <div id="textRendering">
+            <h1>16.1 Text Rendering</h1>
+            <hr>
+            <div id="settingColor">
+                <h3>Setting Color</h3>
+                <p class="color1">Standard Banking Blue</p>
+                <p class="color2">Overdraft Alert</p>
+            </div>
+            <div id="textDecoration">
+                <h3>Text Decoration</h3>
+                <p class="underline">Underline Example</p>
+                <p class="line">Line Through Example</p>
+            </div>
+            <div id="textTransform">
+                <h3>Text Transform</h3>
+                <p class="upper">uppercase text example</p>
+                <p class="cap">capitalize text example</p>
+            </div>
+        </div>
+        <div id="textSpacing">
+            <h1>16.2 Text Spacing</h1>
+            <hr>
+            <div id="letterSpacing">
+                <p class="letter">LETTER SPACING EXAMPLE</p>
+            </div>
+            <div id="wordSpacing">
+                <p class="word">Word Spacing Example Text</p>
+            </div>
+            <div id="lineHeight">
+                <p class="height">
+                    This paragraph shows line height example.
+                    It makes text easier to read.
+                </p>
+            </div>
+        </div>
+        <div id="textPosition">
+            <h1>16.3 Text Position</h1>
+            <hr>
+            <div id="textAlign">
+                <p class="center">Centered Text</p>
+                <p class="right">Right Text</p>
+                <p class="justify">
+                    This is justify example paragraph text to show alignment.
+                </p>
+            </div>
+            <div id="textIndent">
+                <p class="indent">
+                    This paragraph has indent at the first line.
+                </p>
+            </div>
+        </div>
+        <div id="cssFonts">
+            <h1>16.4 CSS Fonts</h1>
+            <hr>
+            <div id="fontFamily">
+                <p class="serif">Serif Font Example</p>
+                <p class="sans">Sans Serif Font Example</p>
+            </div>
+            <div id="fontWeight">
+                <p class="bold">Bold Text Example</p>
+            </div>
+            <div id="fontStyle">
+                <p class="italic">Italic Text Example</p>
+            </div>
+            <div id="fontVariant">
+                <p class="small">Small Caps Example</p>
+            </div>
+        </div>
+    </div>
+    <div class="navbtn">
+        <button class="btn1"><a href="chapter_15.html">Previous</a></button>
+        <button class="btn2"><a href="chapter_17.html">Next</a></button>
+    </div>
+</body>
+</html>

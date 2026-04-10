@@ -1,0 +1,142 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+}
+.topdisplay {
+    width: 100%;
+}
+.middledisplay {
+    width: 25%;
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.childdisplay {
+    width: 75%;
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.middledisplay a {
+    text-decoration: none;
+    color: black;
+}
+.middledisplay a:hover {
+    color: blue;
+}
+.display-none-box {
+    display: none;
+}
+.visibility-hidden-box {
+    visibility: hidden;
+}
+.fit-cover {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.overflow-box {
+    width: 200px;
+    height: 80px;
+    border: 1px solid black;
+    overflow: hidden;
+    padding: 5px;
+}
+.opacity-box {
+    background: #004d99;
+    color: white;
+    padding: 10px;
+    width: 200px;
+    margin-top: 10px;
+}
+/* .opacity-half {
+    opacity: 0.5;
+} */
+.shadow-text {
+    text-shadow: 2px 2px 4px gray;
+}
+.shadow-box {
+    width: 200px;
+    padding: 20px;
+    box-shadow: 2px 2px 6px gray;
+    margin-top: 10px;
+}
+.multi-column {
+    column-count: 2;
+    column-gap: 20px;
+}
+.css-table {
+    display: table;
+    margin-top: 10px;
+}
+.css-row {
+    display: table-row;
+}
+.css-cell {
+    display: table-cell;
+    border: 1px solid black;
+    padding: 10px;
+}
+.header {
+    font-weight: bold;
+    background: #eee;
+}
+.list-custom {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.transform-box {
+    width: 100px;
+    height: 50px;
+    background: blueviolet;
+    color: white;
+    margin: 10px;
+    text-align: center;
+    line-height: 50px;
+    transition: 0.3s;
+}
+.move:hover {
+    transform: translateX(20px);
+}
+.scale:hover {
+    transform: scale(1.2);
+}
+.rotate:hover {
+    transform: rotate(10deg);
+}
+
+@media screen and (max-width: 768px) {
+
+    .middledisplay {
+        width: 100%;
+        float: none;
+    }
+
+    .childdisplay {
+        width: 100%;
+        float: none;
+    }
+}
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .middledisplay {
+        padding: 10px;
+    }
+    .childdisplay {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+    h3 {
+        font-size: 16px;
+    }
+
+}

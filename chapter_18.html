@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter-18</title>
+    <link rel="stylesheet" href="./chapter_18.css">
+    <style>
+        .chapter-header {
+             background-color: blueviolet;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(100, 194, 152, 0.2);
+            margin: 20px auto;
+            width: 90%;
+        }
+
+        .chapter-header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            
+        }
+
+        .chapter-header h2 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 0;
+           
+        }
+        
+        .chapter-header h1:hover{
+                color: red;
+        }
+        .chapter-header h2:hover{
+                color: red;
+        }
+        .navbtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         gap: 20px;
+        margin: 30px auto;
+        width: 90%;
+        }
+        .btn1, .btn2 {
+        padding: 8px 26px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+        /* transition: transform 0.2s ease; */
+        }
+        .btn1{
+            background-color: red;
+            
+        }
+        .btn2{
+            background-color: green;
+        }
+        .btn1 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn2 a{
+            text-decoration: none;
+            display: block;
+            color: white;
+        }
+        .btn1:hover {
+        background-color: #423d3d;
+        transform: translateY(-2px);
+         }
+         .btn2:hover {
+        background-color: rgb(163, 37, 37);
+        transform: translateY(-2px);
+        }
+        
+
+        @media screen and (max-width: 768px) {
+            .chapter-header {
+                padding: 20px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 24px;
+            }
+            .chapter-header h2 {
+                font-size: 16px;
+            }
+
+            /* responsive navbar btn */
+            .navbtn {
+            gap: 10px;
+            }
+           .navbtn .btn {
+            padding: 10px 25px;
+           font-size: 15px;
+         }
+         .btn1, .btn2 {
+            padding: 10px 25px;
+            font-size: 15px;
+        }
+        }
+
+        @media screen and (max-width: 480px) {
+            .chapter-header {
+                padding: 15px 10px;
+            }
+            .chapter-header h1 {
+                font-size: 16px;
+            }
+            .chapter-header h2 {
+                font-size: 14px;
+            }
+            .navbtn {
+            flex-direction: column;
+            gap: 10px;
+           }
+         .navbtn .btn {
+         width: 100%;
+         padding: 12px 0;
+         font-size: 14px;
+        }
+         .btn1, .btn2 {
+            padding: 8px 26px;
+            font-size: 14px;
+            width: 70%; 
+            margin: 8px 0;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="chapter-header">
+        <h1>CHAPTER 18</h1>
+        <h2>Introduction to HTML</h2>
+    </div>
+    <div class="middledisplay">
+        <h2>Table of Contents</h2>
+        <ol>
+            <li><a href="#displayVisibility">Display vs Visibility</a></li>
+            <li><a href="#objectFit">Object Fit</a></li>
+            <li><a href="#cursor">Cursor</a></li>
+            <li><a href="#overflow">Overflow</a></li>
+            <li><a href="#opacity">Opacity</a></li>
+            <li><a href="#shadows">Shadows</a></li>
+            <li><a href="#columns">Columns</a></li>
+            <li><a href="#cssTables">CSS Tables</a></li>
+            <li><a href="#cssLists">CSS Lists</a></li>
+            <li><a href="#transforms">Transforms</a></li>
+        </ol>
+    </div>
+    <div class="childdisplay">
+        <div id="displayVisibility">
+            <h1>18.1 Display vs Visibility</h1>
+            <hr>
+            <p>Display none removes element. Visibility hidden keeps space.</p>
+            <p>Paragraph 1</p>
+            <p class="display-none-box">Paragraph 2</p>
+            <p>Paragraph 3</p><br>
+            <p>Paragraph A</p>
+            <p class="visibility-hidden-box">Paragraph B</p>
+            <p>Paragraph C</p>
+        </div>
+        <div id="objectFit">
+            <h1>18.2 Object Fit</h1>
+            <hr>
+            <img src="https://picsum.photos/200" class="fit-cover">
+        </div>
+        <div id="cursor">
+            <h1>18.3 Cursor</h1>
+            <hr>
+            <!-- Inline css -->
+            <button style="cursor: pointer;" class="cursor-pointer">Pointer</button>
+            <button style="cursor: not-allowed" class="cursor-not">Not Allowed</button>
+            <button  style="cursor: wait;" class="cursor-wait">Wait</button>
+        </div>
+        <div id="overflow">
+            <h1>18.4 Overflow</h1>
+            <hr>
+            <div class="overflow-box overflow-hidden">Content example Content example Content example Content example Content example</div>
+        </div>
+        <div id="opacity">
+            <h1>18.5 Opacity</h1>
+            <hr>
+            <div class="opacity-box">Opacity Full</div>
+            <div class="opacity-box opacity-half">Opacity Half</div>
+        </div>
+        <div id="shadows">
+            <h1>18.6 Shadows</h1>
+            <hr>
+            <h3 class="shadow-text">Shadow Text</h3>
+            <div class="shadow-box">Box Shadow Example</div>
+        </div>
+        <div id="columns">
+            <h1>18.7 Columns</h1>
+            <hr>
+            <div class="multi-column">This is example column text example column text example column text example column text example column text example column text example column text example column text example column text example column text</div>
+        </div>
+        <div id="cssTables">
+            <h1>18.8 CSS Tables</h1>
+            <hr>
+            <div class="css-table">
+                <div class="css-row header">
+                    <div class="css-cell">Name</div>
+                    <div class="css-cell">Amount</div>
+                </div>
+                <div class="css-row">
+                    <div class="css-cell">Deposit</div>
+                    <div class="css-cell">$500</div>
+                </div>
+            </div>
+        </div>
+        <div id="cssLists">
+            <h1>18.9 CSS Lists</h1>
+            <hr>
+            <ul class="list-custom">
+                <li>Verify User</li>
+                <li>Check Data</li>
+                <li>Approve</li>
+            </ul>
+        </div>
+        <div id="transforms">
+            <h1>18.10 Transforms</h1>
+            <hr>
+            <div class="transform-box move">Move</div>
+            <div class="transform-box scale">Scale</div>
+            <div class="transform-box rotate">Rotate</div>
+        </div>
+    </div>
+    <div class="navbtn">
+        <button class="btn1"><a href="chapter_17.html">Previous</a></button>
+        <button class="btn2"><a href="chapter_19.html">Next</a></button>
+    </div>
+</body>
+</html>

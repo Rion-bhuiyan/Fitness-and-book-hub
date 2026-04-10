@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book</title>
+
+    <style>
+        body {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        /* h1 {
+            color: orange; 
+            margin-top: 20px;
+        } */
+
+        .info {
+            margin: 10px 0;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .chapter-title {
+            background-color: navy;
+            padding: 15px;
+            margin: 20px auto;
+            width: 90%;
+            border-radius: 12px;
+            color: white;
+        }
+
+        .chapters {
+            display: grid;
+            /* grid-template-columns: 235px 235px 235px 230px 230px 230px; */
+             /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px;
+            width: 90%;
+            margin: 0 auto 50px auto;
+        }
+
+        .chapters a {
+            display: block;
+            padding: 20px;
+            background-color: #ff6f61; 
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(145, 11, 11, 0.2);
+        }
+
+        .chapters a:hover {
+            transform: translatey(-8px);
+            background-color: #e65c50;
+        }
+
+        /* Responsive  */
+        @media screen and (max-width: 768px){
+            .chapters {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+            }
+        }
+
+        @media screen and (max-width: 480px){
+            .chapters {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body style="background-color:#f9f9f9;"> 
+
+    <h1 style="margin-bottom:10px;color: rgb(36, 148, 152);">HTML CSS BOOK</h1>
+
+    <div class="info">
+        Name: Al Arafat Bhuiyan<br>
+        Trainee ID: 1294365<br>
+        Batch: WADA/PNTL-M/69/01<br>
+        Project: HTML and CSS
+    </div>
+
+    <div class="chapter-title">
+        <h2 >Chapter</h2>
+    </div>
+
+    <div class="chapters" ;">
+        <a href="chapter_01.html" style="background-color: navy;">Chapter 01</a>
+        <a href="chapter_02.html" style="background-color: navy;">Chapter 02</a>
+        <a href="chapter_03.html" style="background-color: navy;">Chapter 03</a>
+        <a href="chapter_04.html" style="background-color: navy;">Chapter 04</a>
+        <a href="chapter_05.html" style="background-color: navy;">Chapter 05</a>
+        <a href="chapter_06.html" style="background-color: navy;">Chapter 06</a>
+        <a href="chapter_07.html" style="background-color: navy;">Chapter 07</a>
+        <a href="chapter_08.html" style="background-color: navy;">Chapter 08</a>
+        <a href="chapter_09.html" style="background-color: navy;">Chapter 09</a>
+        <a href="chapter_10.html" style="background-color: navy;">Chapter 10</a>
+        <a href="chapter_11.html" style="background-color: navy;">Chapter 11</a>
+        <a href="chapter_12.html" style="background-color: navy;">Chapter 12</a>
+        <a href="chapter_13.html" style="background-color: navy;">Chapter 13</a>
+        <a href="chapter_14.html" style="background-color: navy;">Chapter 14</a>
+        <a href="chapter_15.html" style="background-color: navy;">Chapter 15</a>
+        <a href="chapter_16.html" style="background-color: navy;">Chapter 16</a>
+        <a href="chapter_17.html" style="background-color: navy;">Chapter 17</a>
+        <a href="chapter_18.html" style="background-color: navy;">Chapter 18</a>
+        <a href="chapter_19.html" style="background-color: navy;">Chapter 19</a>
+        <a href="chapter_20.html" style="background-color: navy;">Chapter 20</a>
+        <a href="chapter_21.html" style="background-color: navy;">Chapter 21</a>
+        <a href="chapter_22.html" style="background-color: navy;">Chapter 22</a>
+</html>

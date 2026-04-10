@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lucida Sans", "Lucida Grande", sans-serif;
+    background-color: rgb(37, 43, 59);
+    color: white;
+}
+
+.trainer-top {
+    padding: 80px 20px;
+}
+
+.trainer-middle {
+    width: 85%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.trainer-title {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: rgb(36, 148, 152);
+}
+.trainer-title:hover{
+    color: blueviolet;
+}
+
+.trainer-c {
+    font-size: 20px;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.trainer-subtitle {
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: rgb(36, 148, 152);
+}
+
+.trainer-list {
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+.trainer-list li {
+    margin-bottom: 10px;
+}
+
+.trainer-highlight {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}

@@ -1,0 +1,95 @@
+body{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0;
+}
+.textparent{
+  width: 100%;
+}
+.txtmiddle{
+  width: 25%;
+  float: left;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.txtchild{
+  width: 75%;
+  float: left;
+  /* padding: 20px; */
+  /* box-sizing: border-box; */
+}
+.txtmiddle a{
+  text-decoration: none;
+  color: black;
+}
+.txtmiddle a:hover{
+  color: blue;
+}
+.color1{
+  color: rgb(43, 43, 49);
+}
+.color2{
+  color: rgb(173, 48, 125);
+}
+.underline{
+  text-decoration: underline;
+}
+.letter{
+  letter-spacing: 5px;
+}
+.word{
+  word-spacing: 8px;
+}
+.center{
+  text-align: center;
+}
+.right{
+  text-align: right;
+}
+.justify{
+  text-align: justify;
+}
+.indent{
+  text-indent: 40px;
+}
+.bold{
+  font-weight: bold;
+}
+.italic{
+  font-style: italic;
+}
+.small{
+  font-variant: small-caps;
+}
+@media screen and (max-width: 768px){
+ .txtmiddle{
+    width: 100%;
+    float: none;
+  }
+  .txtchild{
+    width: 100%;
+    float: none;
+  }
+}
+@media screen and (max-width: 480px){
+
+  body{
+    font-size: 14px;
+  }
+  .txtmiddle{
+    width: 100%;
+    float: none;
+    padding: 10px;
+  }
+ .txtchild{
+    width: 100%;
+    float: none;
+    padding: 10px;
+  }
+  h1{
+    font-size: 18px;
+  }
+  h3{
+    font-size: 16px;
+  }
+
+}

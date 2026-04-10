@@ -1,0 +1,152 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, sans-serif;
+    margin: 0;
+}
+
+.txtmiddle {
+    width: 25%;
+    float: left;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.txtchild {
+    width: 75%;
+    float: left;
+}
+.txtmiddle a {
+    text-decoration: none;
+    color: black;
+}
+.txtmiddle a:hover {
+    color: rgb(106, 106, 125);
+}
+#bgAttachment{
+    background-image: url(./image/8.mages.jpg);
+}
+.bgcolor {
+    background: #e6f2ff;
+
+    margin-top: 10px;
+}
+.bgimage {
+    height: 120px;
+    margin-top: 10px;
+    background-image: url("./image/1.1303-23478.avif");
+}
+
+.bgrepeat {
+    height: 120px;
+    margin-top: 10px;
+    background-image: url("./image/3.images.jpg");
+    background-repeat: no-repeat;
+}
+
+.bgposition {
+    height: 120px;
+    margin-top: 10px;
+    background-image: url("./image/8.mages.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.bgcontain {
+    height: 100px;
+    margin-top: 10px;
+    background-image: url("./image/5.dark-gym-interior-with-black-dumbbells.html");
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: 2px solid #ccc;
+}
+.bgcover {
+    height: 100px;
+    margin-top: 10px;
+    background-image: url("image/9.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid #ccc;
+}
+
+.bgfixed {
+    height: 120px;
+    margin-top: 10px;
+    padding: 10px;
+    overflow: auto;
+    background-image: url("./image/4.-film.htm");
+    background-attachment: fixed;
+    border: 1px solid #ccc;
+}
+
+.linear {
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+    background: linear-gradient(to right, #004d99, #00a04d);
+}
+.radial {
+    height: 120px;
+    margin-top: 10px;
+    background: radial-gradient(circle, #004d99, white);
+    border: 1px solid #ccc;
+}
+
+.spritebox {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+.sprite {
+    width: 60px;
+    height: 60px;
+    background-image: url("./image/4.-film.htm");
+    border: 1px solid #ccc;
+}
+.home {
+    background-position: 0 0;
+}
+.settings {
+    background-position: -60px 0;
+}
+.user {
+    background-position: -120px 0;
+}
+
+@media screen and (max-width: 768px) {
+
+    .txtmiddle {
+        width: 100%;
+        float: none;
+    }
+    .txtchild {
+        width: 100%;
+        float: none;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+    .txtmiddle {
+        width: 100%;
+        float: none;
+        padding: 10px;
+    }
+    .txtchild {
+        width: 100%;
+        float: none;
+        padding: 10px;
+    }
+    h1 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    .spritebox {
+        flex-direction: column;
+    }
+
+}
